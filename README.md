@@ -2,9 +2,9 @@
 
 # Hi, I'm Muhammet Saraç 👋
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-msarac.me-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://msarac.me)
+[![Portfolio](https://img.shields.io/badge/Portfolio-msarac.me-000000?style=for-the-badge)](https://msarac.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mtsarac-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mtsarac)
-[![Email](https://img.shields.io/badge/Email-ben%40msarac.me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ben@msarac.me)
+[![Email](https://img.shields.io/badge/Email-mtsarac03%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mtsarac03@gmail.com)
 
 </div>
 
@@ -52,9 +52,9 @@ During my Erasmus semester at the **University of Maribor** I also worked with C
 
 ## Projects
 
-- [backup-platform](https://github.com/mtsarac/backup-platform): scheduled SQL Server backups with an agent and a React panel. Started during my internship.
+- [backup-platform](https://github.com/mtsarac/backup-platform): a multi-tenant backup platform for files, PostgreSQL and SQL Server, with Windows and Linux agents, an ASP.NET Core backend and a React panel. Started during my internship.
 - [kaydetmail-mono](https://github.com/mtsarac/kaydetmail-mono): a mail client that keeps working offline. .NET backend, Flutter app.
-- [Wanetra](https://github.com/mtsarac/Wanetra): checks whether my home internet is actually as fast as I pay for. Still early.
+- [Wanetra](https://github.com/mtsarac/Wanetra): checks whether my home internet is actually as fast as I pay for.
 - [portfolio](https://github.com/mtsarac/portfolio): the source of [msarac.me](https://msarac.me), deployed with Docker, Traefik and Cloudflare.
 
 ## Current Focus
